@@ -52,6 +52,7 @@ The project is designed to develop practical cybersecurity skills while document
 |---|---|---|
 | Wireshark | Network protocol analysis | Installed |
 | Tcpdump | Command-line packet capture | Installed |
+|  zeek|Network monitoring and analysis |working on it|
 
 ### Web application security
 
